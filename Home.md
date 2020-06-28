@@ -26,10 +26,3 @@ This repository CB-IDAU implementation is consisted of each step batch program. 
 
 CB-IDAU is implemented by Java and analysis target applications are limited by Java application. Because our implementation use "Soot" which is famous java byte code analysis open source library.
 
-# Tutorial
-TODO
-
-# Sample Project and Data
-TODO
-
-
